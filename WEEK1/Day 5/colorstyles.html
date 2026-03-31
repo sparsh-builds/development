@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GeeksforGeeks</title>
+    <style type="text/css">
+        
+        /* Hexadecimal Style
+        In this style, we define the color in 6-digit hexadecimal numbers (from 0 to F). It is denoted by '#'. The first two digits indicate red color, the next two green color, and the last two blue color. So, if code is #000000, then color is black and if code is #ff0000, then color is red. If code is #ffff00, then the color will be mix of red and green, that is yellow. This is how the mixing of colours takes place.
+        */
+        #hexColor {
+            color: #e74c3c;
+        }
+
+        /* RGB Style 
+        
+        In this, we need to give 3 numbers indicating the amount of red, green, and blue colors respectively required in the mixed color. The range of each color is from 0 to 255. 
+
+Note: rgba(0, 0, 0) is Black color and rgb(255, 255, 255) is White color.*/
+        #rgbColor {
+            color: rgb(231, 76, 60);
+        }
+
+        /* RGBA Style 
+        
+        RGBA Style [Red Green Blue Alpha]:
+This style allows us to make the color transparent according to our will. Alpha indicates the degree of transparency. The range of green, blue, and red is from 0 to 255 and that of alpha is from 0 to 1.
+*/
+        #rgbaColor {
+            color: rgba(231, 76, 60, 0.8);
+        }
+
+        h1 {
+            color: #0FFFF0;
+            background-color: hsl(200, 50%, 20%);
+            color: hsl(200, 20%, 90%);
+        }
+        /*HSL 
+        Here 'H' stands for hue, 'S' for Saturation,and 'L' for Lightness. HSL color values are specified as:
+
+Hue is the color of the image itself. Its range is from 0 to 360. 0 is for red, 120 is for green and 240 is for blue.
+Saturation is the intensity/purity of the hue. 0% is for a shade of gray, and 100% is for the full color.
+When color is fully saturated, the color is considered in the purest/truest version.
+Lightness is the color space's brightness. 0% is for black, and 100% is for white.*/
+        h4 {
+            color: rgb(0, 255, 0);
+            background-color: hsl(150, 20%, 40%);
+            color: hsl(360, 30%, 90%);
+        }
+
+        li {
+            color: rgba(11, 99, 150, 1);
+            background-color: hsl(250, 45%, 60%);
+            color: hsl(175, 35%, 87%);
+        }
+        /*HSLA
+        HSLA Color Values:
+HSLA color values are extensions Of HSL color values, with an Alpha Channel added. Where Alpha denotes the Opacity of a color
+*/
+        h3 {
+            color: hsla(9, 100%, 64%, 0.8);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>GeeksforGeeks</h1>
+    <h4>Programming Languages</h4>
+    <h1 id="hexColor">GeeksforGeeks</h1>
+    <h1 id="rgbColor">GeeksforGeeks</h1>
+    <h1 id="rgbaColor">GeeksforGeeks</h1>
+    <ul>
+        <li>Java</li>
+        <li>C++</li>
+        <li>C</li>
+    </ul>
+    <h3>Interview Series</h3>
+</body>
+
+</html>

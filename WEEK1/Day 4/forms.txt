@@ -1,0 +1,6 @@
+action: Specifies the URL where the form data is sent upon submission.
+method: Defines the HTTP method used to send the data — either "get" or "post".
+target: Determines where to display the server’s response (e.g., "_blank", "_self", "_parent", "_top", or an iframe name).
+enctype: Specifies how form data is encoded when using method="post" (e.g., application/x-www-form-urlencoded, multipart/form-data, text/plain).
+autocomplete: Controls whether the browser should auto-fill form fields ("on" or "off").
+novalidate: A Boolean attribute that prevents the form from being validated before submission.

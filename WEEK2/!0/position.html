@@ -1,0 +1,73 @@
+<html>
+<head>
+    <style>
+        .fixed {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background-color: lightgreen;
+            padding: 20px;
+            border: 2px solid black;
+        }
+        .content {
+            height: 1200px;
+            padding: 10px;
+        }
+        div {
+            border: 1px solid black;
+            padding: 10px;
+            margin: 10px;
+        }
+.relative {
+            position: relative;
+            top: 20px;
+            left: 30px;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0px;
+            background-color: yellow;
+            padding: 10px;
+        }
+
+        .container {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+            margin: 20px auto;
+        }
+        .absolute {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            background-color: pink;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Fixed Positioning Example</h2>
+    <div class="fixed">Fixed Box</div>
+    <div class="content">
+        <p>Scroll down to see that the fixed box stays in place.</p>
+        <p>This content simulates a long page.</p>
+    </div>
+
+       
+    <div>Box 1</div>
+    <div class="relative">Box 2</div>
+
+    <div class="sticky">I am sticky</div>
+    <p>Scroll down to see the effect.</p>
+    <div style="height: 800px;"></div>
+
+    <div class="container">
+        <p>Container with Relative Positioning</p>
+        <div class="absolute">Absolutely Positioned Element</div>
+    </div>
+
+</body>
+</html>
