@@ -1,0 +1,20 @@
+api application programming interface -> set of rules to communicate 2 or more apllications like frontend and backend 
+
+types 
+
+Rest-> represetational state transfer 
+
+soap
+graphql
+websocket
+
+
+REST  -> protocol http and method post , get ,etc 
+
+GET -> server se data fetch krana ho 
+
+POST -> server ko data bhejna ho 
+
+PATCH -> server pe data hai or use update krna hai 
+DELETE -> server p data delete krna ho 
+

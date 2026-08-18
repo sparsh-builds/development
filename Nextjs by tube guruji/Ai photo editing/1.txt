@@ -1,0 +1,6 @@
+nextjs -react framework 
+
+
+npx create-next-app@latest
+
+cd .. for back 

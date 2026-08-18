@@ -1,0 +1,371 @@
+JavaScript is a versatile, dynamically typed programming language that brings life to web pages by making them interactive. It is used for building interactive web applications and supports both client-side and server-side development.
+
+Dynamically typed: Variable types are determined at runtime.
+Single-threaded: Executes one task at a time (but supports asynchronous operations).
+Compiled and interpreted: Modern JavaScript engines combine compilation and interpretation for better performance.
+
+<html>
+<head></head>
+<body>
+    <h1>Check the console for the message!</h1>
+    <script>
+        // This is our first JavaScript program
+        console.log("Hello, World!");
+    </script>
+</body>
+</html>
+
+The<script> tag is used to include JavaScript code inside an HTML document.
+console.log() prints messages to the browser's developer console. Open the browser console to see the "Hello, World!" message.
+
+"Hello World" Program in Server Console
+We can also print the "Hello World" program directly into the console terminal without embedding it into HTML. Create an index.js file and add the code to it.
+
+
+
+
+
+// This is a comment
+console.log("Hello, World!");
+Run it in your terminal with:
+
+node index.js
+
+"Hello World" Program in Server Console
+We can also print the "Hello World" program directly into the console terminal without embedding it into HTML. Create an index.js file and add the code to it.
+
+
+
+
+
+// This is a comment
+console.log("Hello, World!");
+Run it in your terminal with:
+
+node index.js
+
+Features of JavaScript
+Here are some key features of JavaScript that make it a powerful language for web development:
+
+Client-Side Scripting: JavaScript runs on the user's browser, so it has a faster response time without needing to communicate with the server .
+Versatile: Can be used for a wide range of tasks, from simple calculations to complex server-side applications.
+Event-Driven: Responds to user actions (clicks, keystrokes) in real-time.
+Asynchronous: It can handle tasks like fetching data from servers without freezing the user interface.
+Rich Ecosystem: There are numerous libraries and frameworks built on JavaScript, such as React , Angular , and Vue.js, which make development faster and more efficient.
+
+
+JavaScript's flexibility extends to both the client-side and server-side, allowing developers to create complete web applications. Here’s how it functions in each environment:
+
+Client-Side: Involves controlling the browser and its DOM (Document Object Model). Handles user events like clicks and form inputs. Common libraries include AngularJS, ReactJS, and VueJS.
+Server-Side: Involves interacting with databases, manipulating files, and generating responses. Node.js and frameworks like Express.js are widely used for server-side JavaScript, enabling full-stack development.
+
+Programming Paradigms in JavaScript
+JavaScript supports both imperative and declarative programming styles:
+
+Imperative Programming : Focuses on how to perform tasks by controlling the flow of computation. This includes approaches like procedural and object-oriented programming, often using constructs like async/await to handle asynchronous actions.
+Declarative Programming : Focuses on what should be done rather than how it’s done. It emphasizes describing the desired result, such as with arrow functions, without detailing the steps to achieve it.
+
+
+JavaScript was initially designed to run within a web browser that has a JavaScript engine. This engine is built into most major browsers. These are like V8 on Google Chrome, Mozilla Firefox has Spider monkey, and so on. They all are used for the same purpose because the browser cannot directly understand JavaScript code.
+
+JS -> JS engine -> Browser 
+
+Jscore on  Safari and chakra on Microsoft edge are some js engines
+
+js -> js engine -> parsing -> compilation ->  Execution -> Garbage collection -> Event loop -> Chrome
+
+
+This process involves several key stages
+
+Parsing: The engine first reads and interprets the raw JavaScript code. (around 15% of overall code)
+Compilation: It then converts the machine code into machine-readable instructions (roughly 25%).
+Execution: Finally, the compiled code is run (the core 50% of the process), leading to the desired actions in the browser or other environments. Additionally, the engine handles garbage collection to manage memory and utilizes an event loop for asynchronous operations, together accounting for the remaining 10% of the execution lifecycle.
+Note: The JavaScript Engine is a program that reads and executes JavaScript code.
+
+JavaScript in the Browser Development Mode
+Development-Mode
+Development Mode
+When building an application, "Development Mode" refers to working on your local machine before deployment. You write HTML, CSS, and JavaScript in an editor like VS Code. Using a Live Server extension (or manual refreshing), your browser fetches these files from a local server. Crucially, the browser's JavaScript Engine then reads, understands, and executes your JS code, making your webpage interactive and dynamic on your computer.
+
+Working of JavaScript Code in Production
+Production
+production
+In "Production Mode," your optimized HTML, CSS, and JavaScript files are deployed to a remote web server. When a user visits your site, their browser requests these files from the server. The server delivers them, and upon receiving the JavaScript files, the user's browser-based JavaScript Engine efficiently executes your code, providing a seamless and interactive user experience.
+
+Execution Context
+Everything in JavaScript is wrapped inside an execution context, which is an abstract concept (can be treated as a container) that holds all the information about the environment within which the current JavaScript code is being executed.
+
+Phases of the JavaScript Execution Context
+
+Memory Allocation Phase: In this phase, all the functions and variables of the JavaScript code get stored as a key-value pair inside the memory component of the execution context. In the case of a function, JavaScript copied the whole function into the memory block but in the case of variables, it assigned undefined as a placeholder.
+Code Execution Phase: In this phase, the JavaScript code is executed one line at a time inside the Code Component (also known as the Thread of Execution) of the Execution Context. 
+Let's see the whole process through an example.
+
+
+
+
+
+let x = 2;
+​
+let y = x*x;
+​
+console.log(y);
+In the above JavaScript code, there are two variables named x and y. When we run this program, the Global Execution Context is created.
+
+1. Memory Allocation Phase
+
+In this phase, memory is allocated for all variables. Since we are using let, the variables are hoisted but kept in the Temporal Dead Zone (TDZ) until they are initialized.
+1
+2. Code Execution Phase
+
+JavaScript, being a single-threaded language, runs the code line by line.
+Line 1: let x = 2; now x is assigned the value 2.
+Line 2: let y = x * x; JavaScript looks up x from memory, calculates 2 * 2, and assigns 4 to y.
+Line 3: console.log(y); prints 4 to the console.
+3
+3. Final Memory State
+
+At the end of execution, variable x holds the value 2 and variable y holds the value 4. Thus, when console.log(y) runs, we get the output 4.
+
+4
+
+
+Variables in JavaScript are used to store data values. They can be declared in different ways depending on how the value should behave.
+
+Variables can be declared using var, let, or const.
+JavaScript is dynamically typed, so types are decided at runtime.
+You don’t need to specify a data type when creating a variable.
+
+// Old style
+var a = 10    
+
+// Prferred for non-const
+let b = 20;    
+
+// Preferred for const (cannot be changed)
+const c = 30;  
+
+console.log(a);
+console.log(b);
+console.log(c);
+
+Declaring Variables in JavaScript
+Before ES6 (2015): Variables were declared only with var, which is function-scoped and global-scoped, causing issues like hoisting and global pollution.
+ES6 Introduction:let and const were introduced to provide safer alternatives for declaring variables.
+Scope: let and const are block-scoped (limited to { } block) or global-scoped, reducing errors compared to var.
+
+1. var keyword
+var is a keyword in JavaScript used to declare variables and it is Function-scoped and hoisted, allowing redeclaration but can lead to unexpected bugs.
+
+
+
+
+
+var a = "Hello Geeks";
+var b = 10;
+console.log(a);
+console.log(b);
+2. let keyword
+let is a keyword in JavaScript used to declare variables and it is Block-scoped and not hoisted to the top, suitable for mutable variables
+
+
+
+
+
+let a = 12
+let b = "gfg";
+console.log(a);
+console.log(b);
+
+3. const keyword
+const is a keyword in JavaScript used to declare variables and it is Block-scoped, immutable bindings that can't be reassigned, though objects can still be mutated.
+
+
+
+
+
+const a = 5
+let b = "gfg";
+console.log(a);
+console.log(b);
+
+Rules for Naming Variables
+When naming variables in JavaScript, follow these rules
+
+Variable names must begin with a letter, underscore (_), or dollar sign ($).
+Subsequent characters can be letters, numbers, underscores, or dollar signs.
+Variable names are case-sensitive (e.g., age and Age are different variables).
+Reserved keywords (like function, class, return, etc.) cannot be used as variable names.
+
+let userName = "Suman";  // Valid
+let \$price = 100;         // Valid
+let _temp = 0;            // Valid
+let 123name = "Ajay";    // Invalid
+let function = "gfg"; // Invalid
+
+
+Interesting Facts about Variables in JavaScript
+1. let or const are preferred over var: Initially, all the variables in JavaScript were written using the var keyword but in ES6 the keywords let and const were introduced. The main issue with var is, scoping.
+
+
+
+
+
+if (true) {
+    var x = 10;
+    let y = 20;
+}
+​
+console.log(x);  // 10 (var is function-scoped)
+console.log(y);  // Error (let is block-scoped)
+2. var is function scoped: Can be accessed outside block if within the function.
+
+
+
+
+
+if (true) {
+  var x = 10; 
+}
+// Accessible outside the block
+// because we are in same function
+console.log(x);
+3. let and const are block scoped : Cannot be accessed outside block even if inside the same function
+
+
+
+
+
+if (true) {
+  let y = 20;
+  const z = 30;
+}
+console.log(y, z); // ReferenceError
+4. var can be redeclared in the same scope, but let and const cannot be
+
+
+
+
+
+var x = 10;
+var x = 20; // Allowed
+​
+let y = 30;
+let y = 40; // SyntaxError
+​
+const z = 50;
+const z = 60; // SyntaxError
+
+5. We can change elements of array or objects even if declared as const.
+
+
+
+
+
+const ob = { a: 10 };
+ob.a = 20; // Allowed
+​
+const arr = [10, 20, 30]
+arr[2] = 40
+console.log(arr)  // Allowed
+​
+/* TypeError in the below lines
+obj = { b: 30 }; 
+arr = [50, 100] */
+
+We can print a user's name in JavaScript using methods like alert(), console.log(), document.write(),document.getElementById(). Each method serves a specific purpose depending on the output scenario.
+
+1. Using alert( )
+This method is used when you want to show the output in the form of a pop-up. This is useful for creating a direct communication channel with users. It is also effective in providing immediate information or feedback.
+
+
+
+
+
+<html>
+<head>
+</head>
+<body>
+    <script>
+        let userName = prompt("Method 1: Please enter your name:");
+        alert("Your name is: " + userName);
+    </script>
+</body>
+</html>
+Prompt Input: The prompt() function is used to display a dialog box asking the user to input their name, which is then stored in the userName variable.
+alert Output: The alert() function displays the entered name in a pop-up message, combining a string with the userName variable.
+Dynamic Interaction: The code demonstrates dynamic interaction by accepting user input and immediately displaying it back, making it useful for simple inputs.
+
+2. Using console.log( )
+This method is used when you want to output the information to the browser console for debugging or logging. This method is mainly used by developers to track variables and outputs in a program.
+
+
+
+
+
+<html>
+<head>
+</head>
+<body>
+    <script>
+        let userName = prompt("Method 1: Please enter your name:");
+        console.log("Your name is: " + userName);  // can see using inspect -> Console
+    </script>
+</body>
+</html>
+Prompt Input: The prompt() function is used to gather user input, displaying a dialog box where the user enters their name, which is stored in the userName variable.
+Console Output: The console.log() method outputs the message "Your name is: " along with the user's input to the browser's developer console, making it visible for debugging purposes.
+Non-Intrusive Logging: Unlike alert(), console.log() does not interrupt the user experience, making it a preferred choice for logging information during development.
+
+3. Using document.write( )
+This method is used when you want to directly write some content to the HTML document. This method is useful when you want to dynamically update the webpage's display without any additional manipulation.
+
+
+
+
+
+<html>
+<head></head>
+<body>
+    <div>
+        This is div 1
+    </div>
+    <div>
+        This is div 2
+    </div>
+    <script>
+        let userName = prompt("Method 1: Please enter your name:");
+        document.write("Your name is: " + userName);
+    </script>
+</body>
+</html>
+Prompt Input: The prompt() function collects the user's name via a dialog box, storing the input in the userName variable.
+Dynamic HTML Update: The document.write() method dynamically writes the text "Your name is: " along with the user input directly into the HTML document.
+Replaces Existing Content: When document.write() is executed after the page has fully loaded, it overwrites the entire existing content of the document.
+
+4. Using document.getElementById( )
+This method is used when you want to update the content of an HTML element with a specific ID. This method is useful when you want to update some specific sections of a webpage.
+
+
+
+
+
+<html>
+<head></head>
+<body>
+    <div id="output">
+        This is div 1
+    </div>
+    <div>
+        This is div 2
+    </div>
+    <script>
+        let userName = prompt("Method 1: Please enter your name:");
+        document.getElementById("output").innerHTML = "Your name is: " + userName;
+    </script>
+</body>
+</html>
+Prompt Input: The prompt() function collects the user's name via a dialog box, storing the entered value in the userName variable.
+Dynamic DOM Manipulation: The document.getElementById() method is used to locate the element with the id attribute of "output" in the DOM, allowing for dynamic updates to its content.
+Non-Disruptive Update: Unlike document.write(), modifying the innerHTML property updates only the specified element's content without overwriting the entire document.
+

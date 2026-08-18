@@ -1,0 +1,32 @@
+// Server ko create krna file ka main kaam 
+
+const express = require('express') // importing express module
+
+const app = express() // creating instance of express
+
+const notes =[]
+
+module.exports = app // exporting the instance of express to use in other files
+
+/*
+    note = {
+        title: "My first ",
+        description: "this was my first "
+}
+        const notes =[
+        {
+            title: "My first ",
+            description: "this was my first "
+        }
+
+        {
+            title: "My first ",
+            description: "this was my first "
+        }
+        
+        ]
+
+    
+
+
+*/

@@ -1,0 +1,20 @@
+written code 
+
+npm js ki site p packages wha s install kro 
+
+  -->  node filename.js to run a file in terminal
+
+node modules k andar folde rm json m code store hota hai 
+
+package json maintain humara code kin package p dependent hai 
+
+folder k andar ka package.json other dependencies ko rackhta hai 
+
+pckage lock .json sari dependies maintain krta hai 
+
+y apne aap ko khud handle krti hai 
+
+npm init -y start nodejs application
+
+npm i express -> install express package 
+

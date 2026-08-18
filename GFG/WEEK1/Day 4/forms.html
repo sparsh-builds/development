@@ -33,6 +33,38 @@
             padding: 8px;
             margin-bottom: 10px;
         }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        input[type="date"] {
+            width: calc(100% - 20px);
+            padding: 8px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .gender-group {
+            margin-bottom: 10px;
+        }
+        .gender-group label {
+            display: inline-block;
+            margin-left: 10px;
+        }
+        input[type="radio"] {
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        
     </style>
 </head>
 
@@ -41,7 +73,7 @@
 <fieldset>
 <legend>User Personal Information</legend>
 
-<label>Full Name:</label>
+<label for="Name">Full Name:</label>
 <input type="text" required>
 
 <label>Email:</label>
