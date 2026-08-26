@@ -1,0 +1,8 @@
+-> help in server side rendering as well as client side while react only does client side 
+
+-> react has funcional and clss based componets but now we want components based on where they runn 
+
+next has file base routing 
+
+full satck framework
+

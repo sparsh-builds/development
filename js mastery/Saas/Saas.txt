@@ -1,0 +1,10 @@
+npm create vite@latest
+
+enter for package name
+
+rafce shortcut to create react function
+
+cls for clear screen and ctrl +c for quit the server 
+
+npm install -D tailwindcss@^3.4.17 postcss autoprefixer
+

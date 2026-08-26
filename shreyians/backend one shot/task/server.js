@@ -2,7 +2,7 @@
 
 const app = require('./src/app') // importing the instance of express from app.js
 
-app.listen(3000, () => { // mail prot no 25 and files 20
+app.listen(3000, () => { // mail port no 25 and files 20
     console.log('Server is running on port 3000')
 })
 

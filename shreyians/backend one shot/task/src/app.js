@@ -6,6 +6,16 @@ const app = express() // creating instance of express
 
 const notes =[]
 
+app.use(express.json())
+
+app.post('/notes' , (req,res) =>{
+    notes.push(req.body)
+
+    res.status(201).json({
+        message:"node created "
+    })
+})
+
 module.exports = app // exporting the instance of express to use in other files
 
 /*
