@@ -16,6 +16,14 @@ app.post('/notes' , (req,res) =>{
     })
 })
 
+app.get('/notes', (req,res) =>{
+
+    res.status(200).json({
+        message:"notes fetched success",
+        notes:notes
+    })
+})
+
 module.exports = app // exporting the instance of express to use in other files
 
 /*
