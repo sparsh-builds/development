@@ -112,10 +112,32 @@ let y = x*x;
 console.log(y);
 In the above JavaScript code, there are two variables named x and y. When we run this program, the Global Execution Context is created.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 1. Memory Allocation Phase
 
 In this phase, memory is allocated for all variables. Since we are using let, the variables are hoisted but kept in the Temporal Dead Zone (TDZ) until they are initialized.
 1
+
+
+
+
+
+
+
+
+
 2. Code Execution Phase
 
 JavaScript, being a single-threaded language, runs the code line by line.
@@ -123,9 +145,28 @@ Line 1: let x = 2; now x is assigned the value 2.
 Line 2: let y = x * x; JavaScript looks up x from memory, calculates 2 * 2, and assigns 4 to y.
 Line 3: console.log(y); prints 4 to the console.
 3
+
+
+
+
+
+
+
+
+
+
+
+
+
 3. Final Memory State
 
 At the end of execution, variable x holds the value 2 and variable y holds the value 4. Thus, when console.log(y) runs, we get the output 4.
+
+
+
+
+
+
 
 4
 
@@ -154,6 +195,15 @@ Before ES6 (2015): Variables were declared only with var, which is function-scop
 ES6 Introduction:let and const were introduced to provide safer alternatives for declaring variables.
 Scope: let and const are block-scoped (limited to { } block) or global-scoped, reducing errors compared to var.
 
+
+
+
+
+
+
+
+
+
 1. var keyword
 var is a keyword in JavaScript used to declare variables and it is Function-scoped and hoisted, allowing redeclaration but can lead to unexpected bugs.
 
@@ -165,6 +215,8 @@ var a = "Hello Geeks";
 var b = 10;
 console.log(a);
 console.log(b);
+
+
 2. let keyword
 let is a keyword in JavaScript used to declare variables and it is Block-scoped and not hoisted to the top, suitable for mutable variables
 
@@ -205,6 +257,8 @@ let function = "gfg"; // Invalid
 
 
 Interesting Facts about Variables in JavaScript
+
+
 1. let or const are preferred over var: Initially, all the variables in JavaScript were written using the var keyword but in ES6 the keywords let and const were introduced. The main issue with var is, scoping.
 
 
@@ -218,6 +272,13 @@ if (true) {
 ​
 console.log(x);  // 10 (var is function-scoped)
 console.log(y);  // Error (let is block-scoped)
+
+
+
+
+
+
+
 2. var is function scoped: Can be accessed outside block if within the function.
 
 
@@ -241,6 +302,8 @@ if (true) {
   const z = 30;
 }
 console.log(y, z); // ReferenceError
+
+
 4. var can be redeclared in the same scope, but let and const cannot be
 
 
@@ -296,6 +359,12 @@ Prompt Input: The prompt() function is used to display a dialog box asking the u
 alert Output: The alert() function displays the entered name in a pop-up message, combining a string with the userName variable.
 Dynamic Interaction: The code demonstrates dynamic interaction by accepting user input and immediately displaying it back, making it useful for simple inputs.
 
+
+
+
+
+
+
 2. Using console.log( )
 This method is used when you want to output the information to the browser console for debugging or logging. This method is mainly used by developers to track variables and outputs in a program.
 
@@ -342,6 +411,14 @@ This method is used when you want to directly write some content to the HTML doc
 Prompt Input: The prompt() function collects the user's name via a dialog box, storing the input in the userName variable.
 Dynamic HTML Update: The document.write() method dynamically writes the text "Your name is: " along with the user input directly into the HTML document.
 Replaces Existing Content: When document.write() is executed after the page has fully loaded, it overwrites the entire existing content of the document.
+
+
+
+
+
+
+
+
 
 4. Using document.getElementById( )
 This method is used when you want to update the content of an HTML element with a specific ID. This method is useful when you want to update some specific sections of a webpage.
